@@ -1,1 +1,1 @@
-# fast-ai-bakery-custom-dataset-and-classifier
+# fast-ai-custom-dataset-and-classifier
